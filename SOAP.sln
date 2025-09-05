@@ -1,0 +1,56 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Servidor", "Servidor", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Clientes", "Clientes", "{D66F8165-B76F-499D-BF6C-41C2A2FE512D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SOAP.Servicios", "SOAP.Servicios\SOAP.Servicios.csproj", "{9FB41A20-5898-4377-8FD2-89604E2794E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Velocidad", "Velocidad\Velocidad.csproj", "{F485A899-239D-43F6-8B5D-CC50B5E836AF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SOAP.Cliente", "SOAP.Cliente\SOAP.Cliente.csproj", "{A110A3A6-5879-4084-837C-9D13970A9993}"
+	ProjectSection(ProjectDependencies) = postProject
+		{F485A899-239D-43F6-8B5D-CC50B5E836AF} = {F485A899-239D-43F6-8B5D-CC50B5E836AF}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SOAP.ServiciosBD", "SOAP.ServiciosBD\SOAP.ServiciosBD.csproj", "{FD6F7EEC-9381-405C-A04D-B128D6E3378E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9FB41A20-5898-4377-8FD2-89604E2794E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FB41A20-5898-4377-8FD2-89604E2794E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FB41A20-5898-4377-8FD2-89604E2794E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FB41A20-5898-4377-8FD2-89604E2794E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F485A899-239D-43F6-8B5D-CC50B5E836AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F485A899-239D-43F6-8B5D-CC50B5E836AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F485A899-239D-43F6-8B5D-CC50B5E836AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F485A899-239D-43F6-8B5D-CC50B5E836AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A110A3A6-5879-4084-837C-9D13970A9993}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A110A3A6-5879-4084-837C-9D13970A9993}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A110A3A6-5879-4084-837C-9D13970A9993}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A110A3A6-5879-4084-837C-9D13970A9993}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FD6F7EEC-9381-405C-A04D-B128D6E3378E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD6F7EEC-9381-405C-A04D-B128D6E3378E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD6F7EEC-9381-405C-A04D-B128D6E3378E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD6F7EEC-9381-405C-A04D-B128D6E3378E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9FB41A20-5898-4377-8FD2-89604E2794E6} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{F485A899-239D-43F6-8B5D-CC50B5E836AF} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{A110A3A6-5879-4084-837C-9D13970A9993} = {D66F8165-B76F-499D-BF6C-41C2A2FE512D}
+		{FD6F7EEC-9381-405C-A04D-B128D6E3378E} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C01BC7CC-2EAA-4AA2-9958-A11B47511D34}
+	EndGlobalSection
+EndGlobal
